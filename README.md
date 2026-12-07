@@ -42,4 +42,6 @@ To develop a simple web application that helps students plan daily study tasks, 
 - Cloud database support
 
 ## Author
-Add your name and college details here before submission.
+Name: Vadde Manasa
+College: Ravindra college of Engineering for women
+Project: Student Study Planner
