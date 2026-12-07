@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="tag">STUDENT PRODUCTIVITY</div>
+      <h1>Study Planner</h1>
+      <p>Plan your day, stay focused, and track your progress.</p>
+    </header>
+
+    <section class="stats" aria-label="Task summary">
+      <div class="stat"><span id="totalCount">0</span><small>Total tasks</small></div>
+      <div class="stat"><span id="pendingCount">0</span><small>Pending</small></div>
+      <div class="stat"><span id="completedCount">0</span><small>Completed</small></div>
+    </section>
+
+    <section class="panel">
+      <h2>Add a study task</h2>
+      <form id="taskForm">
+        <label for="taskInput">Task name</label>
+        <input id="taskInput" type="text" placeholder="e.g. Revise Java loops" maxlength="80" required>
+        <div class="form-row">
+          <div>
+            <label for="subjectInput">Subject</label>
+            <input id="subjectInput" type="text" placeholder="e.g. Java" maxlength="30">
+          </div>
+          <div>
+            <label for="dateInput">Due date</label>
+            <input id="dateInput" type="date">
+          </div>
+        </div>
+        <button class="primary" type="submit">＋ Add task</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="list-heading">
+        <h2>Your tasks</h2>
+        <select id="filterSelect" aria-label="Filter tasks">
+          <option value="all">All tasks</option>
+          <option value="pending">Pending</option>
+          <option value="completed">Completed</option>
+        </select>
+      </div>
+      <ul id="taskList" class="task-list"></ul>
+      <p id="emptyMessage" class="empty">No tasks yet. Add your first study task above.</p>
+    </section>
+    <footer>Study Planner · Mini Project</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
